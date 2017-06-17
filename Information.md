@@ -1,3 +1,4 @@
+![Image](http://i.imgur.com/12c5HpD.png)
 # discordblacklist
 ## A nodejs package that facilitates getting banned Discord users from DiscordBans
 
