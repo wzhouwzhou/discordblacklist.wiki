@@ -9,4 +9,4 @@
 
 [Chips Discord Bot](https://chipsbot.me/)
 
-#### Want to contribute? Check out Contributing.md
+#### Want to contribute? Check out [this link](https://github.com/wzhouwzhou/discordblacklist/blob/master/.github/CONTRIBUTING.md)
